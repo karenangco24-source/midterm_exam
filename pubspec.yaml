@@ -51,6 +51,19 @@ dev_dependencies:
 
 # The following section is specific to Flutter packages.
 flutter:
+  assets:
+    - images/A.png
+    - images/B.png
+    - images/C.png
+    - images/D.png
+    - images/E.png
+    - images/F.png
+    - images/G.png
+    - images/H.png
+    - images/I.png
+    - images/J.png
+    - images/K.png
+    - images/L.png
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in
