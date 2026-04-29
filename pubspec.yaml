@@ -64,6 +64,15 @@ flutter:
     - images/J.png
     - images/K.png
     - images/L.png
+    - images/Share.png
+
+  fonts:
+    - family: Raleway
+      fonts:
+        - asset: fonts/raleway.extrabold.ttf
+    - family: Nunito
+      fonts:
+        - asset: fonts/nunito.extrabold.ttf
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

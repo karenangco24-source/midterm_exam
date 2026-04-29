@@ -30,16 +30,59 @@ class ProductPage extends StatelessWidget {
               width: 750,
               color: Colors.white,
               child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Image A (topmost)
                   Image.asset(
                     'images/A.png',
                     width: double.infinity,
                     fit: BoxFit.cover,
                   ),
 
-                  // keep scroll height
-                  const SizedBox(height: 4500),
+                  const SizedBox(height: 30),
+
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    child: Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        const Text(
+                          '\$17.00',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 55,
+                          ),
+                        ),
+                        GestureDetector(
+                          onTap: () {},
+                          child: SizedBox(
+                            width: 55,
+                            height: 55,
+                            child: Image.asset(
+                              'images/Share.png',
+                              fit: BoxFit.contain,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+
+                  const SizedBox(height: 12),
+
+                  const Padding(
+                    padding: EdgeInsets.symmetric(horizontal: 40),
+                    child: Text(
+                      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam arcu mauris, scelerisque eu mauris id, pretium pulvinar sapien.',
+                      style: TextStyle(
+                        fontFamily: 'Nunito',
+                        fontSize: 30,
+                        color: Color.fromARGB(221, 0, 0, 0),
+                      ),
+                    ),
+                  ),
+
+                  const SizedBox(height: 4400),
                 ],
               ),
             ),
