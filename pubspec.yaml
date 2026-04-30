@@ -72,7 +72,7 @@ flutter:
         - asset: fonts/raleway.extrabold.ttf
     - family: Nunito
       fonts:
-        - asset: fonts/nunito.extrabold.ttf
+        - asset: fonts/nunito-sans.light.ttf
 
   # The following line ensures that the Material Icons font is
   # included with your application, so that you can use the icons in

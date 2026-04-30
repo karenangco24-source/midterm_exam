@@ -56,8 +56,8 @@ class ProductPage extends StatelessWidget {
                         GestureDetector(
                           onTap: () {},
                           child: SizedBox(
-                            width: 55,
-                            height: 55,
+                            width: 60,
+                            height: 60,
                             child: Image.asset(
                               'images/Share.png',
                               fit: BoxFit.contain,
@@ -77,8 +77,95 @@ class ProductPage extends StatelessWidget {
                       style: TextStyle(
                         fontFamily: 'Nunito',
                         fontSize: 30,
+                        fontWeight: FontWeight.w500,
                         color: Color.fromARGB(221, 0, 0, 0),
                       ),
+                    ),
+                  ),
+
+                  const SizedBox(height: 30),
+
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        const Text(
+                          'Variations',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 40,
+                            fontWeight: FontWeight.bold,
+                          ),
+                        ),
+
+                        const SizedBox(width: 20),
+
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 27, vertical: 7),
+                          decoration: BoxDecoration(
+                            color: const Color.fromARGB(255, 241, 241, 241),
+                            borderRadius: BorderRadius.circular(6),
+                          ),
+                          child: const Text(
+                            'Pink',
+                            style: TextStyle(
+                              fontFamily: 'Nunito',
+                              fontSize: 25,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        ),
+
+                        const SizedBox(width: 10),
+
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 7),
+                          decoration: BoxDecoration(
+                            color: const Color.fromARGB(255, 241, 241, 241),
+                            borderRadius: BorderRadius.circular(6),
+                          ),
+                          child: const Text(
+                            'M',
+                            style: TextStyle(
+                              fontFamily: 'Nunito',
+                              fontSize: 25,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+                        ),
+
+                        const Spacer(),
+
+                        Container(
+                          width: 55,
+                          height: 55,
+                          decoration: const BoxDecoration(
+                            color: Color.fromARGB(255, 38, 56, 250),
+                            shape: BoxShape.circle,
+                          ),
+                          child: const Icon(
+                            Icons.arrow_forward,
+                            color: Colors.white,
+                            size: 37,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+
+                  const SizedBox(height: 30),
+
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    child: Row(
+                      children: [
+                        _thumb('images/B.png'),
+                        const SizedBox(width: 10),
+                        _thumb('images/C.png'),
+                        const SizedBox(width: 10),
+                        _thumb('images/D.png'),
+                      ],
                     ),
                   ),
 
@@ -88,6 +175,19 @@ class ProductPage extends StatelessWidget {
             ),
           ),
         ],
+      ),
+    );
+  }
+
+  Widget _thumb(String path) {
+    return ClipRRect(
+      borderRadius: BorderRadius.circular(10),
+      child: Image.asset(
+        path,
+        width: 150,
+        height: 150,
+        fit: BoxFit.cover,
+        alignment: AlignmentGeometry.center,
       ),
     );
   }
