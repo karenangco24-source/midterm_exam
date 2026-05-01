@@ -578,6 +578,76 @@ class ProductPage extends StatelessWidget {
                     ),
                   ),
 
+              const SizedBox(height: 35),
+
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 40),
+                child: Row(
+                  children: [
+                    const Text(
+                      'Most Popular',
+                      style: TextStyle(
+                        fontFamily: 'Raleway',
+                        fontSize: 43,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+
+                    const Spacer(),
+
+                    GestureDetector(
+                      onTap: () {},
+                      child: const Text(
+                        'See All',
+                        style: TextStyle(
+                          fontFamily: 'Raleway',
+                          fontSize: 30,
+                          fontWeight: FontWeight.w600,
+                          color: Color.fromARGB(255, 0, 0, 0),
+                        ),
+                      ),
+                    ),
+
+                    const SizedBox(width: 18),
+
+                    Container(
+                      width: 60,
+                      height: 60,
+                      decoration: const BoxDecoration(
+                        color: Color.fromARGB(255, 38, 56, 250),
+                        shape: BoxShape.circle,
+                      ),
+                      child: const Icon(
+                        Icons.arrow_forward,
+                        color: Colors.white,
+                        size: 37,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+
+      const SizedBox(height: 18),
+
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 40),
+          child: Row(
+            children: [
+              Expanded(
+                child: _popularBox('images/E.png', 1.4, const Alignment(0, -1.2), 'New'),
+              ),
+              const SizedBox(width: 15),
+              Expanded(
+                child: _popularBox('images/F.png', 1.1, const Alignment(0, -1.0), 'Sale'),
+              ),
+              const SizedBox(width: 15),
+              Expanded(
+                child: _popularBox('images/G.png', 1.15, const Alignment(-0.2, -0.7), 'Hot'),
+              ),
+            ],
+          ),
+        ),
+
                   const SizedBox(height: 4400),
                 ],
               ),
@@ -600,4 +670,86 @@ class ProductPage extends StatelessWidget {
       ),
     );
   }
+
+Widget _popularBox(
+  String imagePath,
+  double scale,
+  Alignment alignment,
+  String label,
+) {
+  return Expanded(
+    child: Container(
+      height: 280,
+      padding: const EdgeInsets.all(10),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(20),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.black.withOpacity(0.1),
+            blurRadius: 12,
+            spreadRadius: 2,
+            offset: const Offset(0, 5),
+          ),
+        ],
+      ),
+      child: Column(
+        children: [
+          // IMAGE
+          ClipRRect(
+            borderRadius: BorderRadius.circular(12),
+            child: SizedBox(
+              height: 205,
+              width: double.infinity,
+              child: ClipRect(
+                child: Transform.scale(
+                  scale: scale,
+                  child: Image.asset(
+                    imagePath,
+                    fit: BoxFit.cover,
+                    alignment: alignment,
+                  ),
+                ),
+              ),
+            ),
+          ),
+
+          const SizedBox(height: 10),
+
+          Row(
+            children: [
+              const Text(
+                '1780',
+                style: TextStyle(
+                  fontSize: 30,
+                  fontFamily: 'Raleway',
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+
+              const SizedBox(width: 5),
+
+              const Icon(
+                Icons.favorite,
+                size: 25,
+                color: Color.fromARGB(255, 33, 33, 243),
+              ),
+
+              const Spacer(),
+
+              Text(
+                label,
+                style: const TextStyle(
+                  fontSize: 25,
+                  fontFamily: 'Raleway',
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+    ),
+  );
+}
 }
