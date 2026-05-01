@@ -552,7 +552,27 @@ class ProductPage extends StatelessWidget {
                   ],
                 ),
   
-                
+              const SizedBox(height: 50),
+
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(vertical: 20),
+                decoration: BoxDecoration(
+                  color: const Color.fromARGB(255, 38, 73, 250),
+                  borderRadius: BorderRadius.circular(20),
+                ),
+                child: const Center(
+                  child: Text(
+                    'View All Reviews',
+                    style: TextStyle(
+                      fontFamily: 'Nunito',
+                      fontSize: 30,
+                      fontWeight: FontWeight.w400,
+                      color: Colors.white,
+                    ),
+                  ),
+                ),
+              ),
                         ],
                       ),
                     ),
