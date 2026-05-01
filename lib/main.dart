@@ -278,10 +278,10 @@ class ProductPage extends StatelessWidget {
                   Row(
                     children: [
                       const Text(
-                        'Size Guide',
+                        'Size guide',
                         style: TextStyle(
                           fontFamily: 'Raleway',
-                          fontSize: 33,
+                          fontSize: 35,
                           fontWeight: FontWeight.w600,
                         ),
                       ),
@@ -289,8 +289,8 @@ class ProductPage extends StatelessWidget {
                       const Spacer(),
 
                       Container(
-                        width: 55,
-                        height: 55,
+                        width: 60,
+                        height: 60,
                         decoration: const BoxDecoration(
                           color: Color.fromARGB(255, 38, 56, 250),
                           shape: BoxShape.circle,
@@ -303,6 +303,129 @@ class ProductPage extends StatelessWidget {
                       ),
                     ],
                   ),
+
+                    const SizedBox(height: 28),
+
+                    const Text(
+                      'Delivery',
+                      style: TextStyle(
+                        fontFamily: 'Raleway',
+                        fontSize: 40,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+
+                    const SizedBox(height: 18),
+
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
+                  decoration: BoxDecoration(
+                    border: Border.all(
+                      color: const Color.fromARGB(255, 38, 56, 250),
+                      width: 2,
+                    ),
+                    borderRadius: BorderRadius.circular(20),
+                  ),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      const Text(
+                        'Standard',
+                        style: TextStyle(
+                          fontFamily: 'Nunito',
+                          fontSize: 33,
+                          fontWeight: FontWeight.w600
+                        ),
+                      ),
+
+                      const SizedBox(width: 12),
+
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                        decoration: BoxDecoration(
+                          color: const Color.fromARGB(255, 240, 245, 255),
+                          borderRadius: BorderRadius.circular(6),
+                        ),
+                        child: const Text(
+                          '5–7 days',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 25,
+                            fontWeight: FontWeight.w500,
+                            color: Color.fromARGB(255, 33, 54, 243),
+                          ),
+                        ),
+                      ),
+
+                      const Spacer(),
+
+                      const Text(
+                        '\$3.00',
+                        style: TextStyle(
+                          fontFamily: 'Raleway',
+                          fontSize: 33,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+
+                 const SizedBox(height: 10),
+
+                Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
+                  decoration: BoxDecoration(
+                    border: Border.all(
+                      color: const Color.fromARGB(255, 38, 56, 250),
+                      width: 2,
+                    ),
+                    borderRadius: BorderRadius.circular(20),
+                  ),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      const Text(
+                        'Express',
+                        style: TextStyle(
+                          fontFamily: 'Nunito',
+                          fontSize: 33,
+                          fontWeight: FontWeight.w600
+                        ),
+                      ),
+
+                      const SizedBox(width: 30),
+
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                        decoration: BoxDecoration(
+                          color: const Color.fromARGB(255, 240, 245, 255),
+                          borderRadius: BorderRadius.circular(6),
+                        ),
+                        child: const Text(
+                          '1–2 days',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 25,
+                            fontWeight: FontWeight.w500,
+                            color: Color.fromARGB(255, 33, 54, 243),
+                          ),
+                        ),
+                      ),
+
+                      const Spacer(),
+
+                      const Text(
+                        '\$12.00',
+                        style: TextStyle(
+                          fontFamily: 'Raleway',
+                          fontSize: 33,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
 
                         ],
                       ),

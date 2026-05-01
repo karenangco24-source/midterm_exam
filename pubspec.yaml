@@ -73,6 +73,8 @@ flutter:
           weight: 800
         - asset: fonts/raleway.bold.ttf
           weight: 600
+        - asset: fonts/raleway.medium.ttf
+          weight: 500
     - family: Nunito
       fonts:
         - asset: fonts/nunito-sans.light.ttf
