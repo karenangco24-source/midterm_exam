@@ -169,7 +169,7 @@ class ProductPage extends StatelessWidget {
                     ),
                   ),
 
-                  const SizedBox(height: 28),
+                  const SizedBox(height: 25),
 
                   Padding(
                     padding: const EdgeInsets.symmetric(horizontal: 40),
@@ -207,7 +207,7 @@ class ProductPage extends StatelessWidget {
                           Row(
                             children: [
                               Container(
-                                padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 7),
+                                padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 6),
                                 decoration: BoxDecoration(
                                   color: const Color.fromARGB(255, 255, 236, 236),
                                   borderRadius: BorderRadius.circular(6),
@@ -225,7 +225,7 @@ class ProductPage extends StatelessWidget {
                               const SizedBox(width: 13),
 
                               Container(
-                                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 7),
+                                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 6),
                                 decoration: BoxDecoration(
                                   color: const Color.fromARGB(255, 255, 236, 236),
                                   borderRadius: BorderRadius.circular(6),
@@ -241,6 +241,35 @@ class ProductPage extends StatelessWidget {
                               ),
                             ],
                           ),
+
+                          const SizedBox(height: 22),
+
+                      const Text(
+                        'Origin',
+                        style: TextStyle(
+                          fontFamily: 'Raleway',
+                          fontSize: 33,
+                        ),
+                      ),
+
+                      const SizedBox(height: 15),
+
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 7),
+                        decoration: BoxDecoration(
+                          color: const Color.fromARGB(255, 236, 241, 255),
+                          borderRadius: BorderRadius.circular(6),
+                        ),
+                        child: const Text(
+                          'EU',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontSize: 28,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+
                         ],
                       ),
                     ),
