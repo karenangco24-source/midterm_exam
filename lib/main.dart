@@ -273,7 +273,7 @@ class ProductPage extends StatelessWidget {
                         ),
                       ),
 
-                  const SizedBox(height: 24),
+                  const SizedBox(height: 25),
 
                   Row(
                     children: [
@@ -315,7 +315,7 @@ class ProductPage extends StatelessWidget {
                       ),
                     ),
 
-                    const SizedBox(height: 18),
+                    const SizedBox(height: 23),
 
                 Container(
                   padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
@@ -427,6 +427,47 @@ class ProductPage extends StatelessWidget {
                   ),
                 ),
 
+                 const SizedBox(height: 55),
+
+                    const Text(
+                      'Rating & Reviews',
+                      style: TextStyle(
+                        fontFamily: 'Raleway',
+                        fontSize: 40,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+
+                    const SizedBox(height: 20),
+
+                  Row(
+                    children: [
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
+                      const Icon(Icons.star_border, color: Color.fromARGB(255, 232, 174, 0), size: 60),
+
+                      const SizedBox(width: 25),
+
+                      Container(
+                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 1),
+                        decoration: BoxDecoration(
+                          color: const Color.fromARGB(255, 221, 232, 255),
+                          borderRadius: BorderRadius.circular(15),
+                        ),
+                        child: const Text(
+                          '4/5',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 30,
+                            fontWeight: FontWeight.w600,
+                            color: Color.fromARGB(255, 0, 0, 0),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
                         ],
                       ),
                     ),
