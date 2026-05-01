@@ -77,7 +77,7 @@ class ProductPage extends StatelessWidget {
                       style: TextStyle(
                         fontFamily: 'Nunito',
                         fontSize: 30,
-                        fontWeight: FontWeight.w500,
+                        fontWeight: FontWeight.w600,
                         color: Color.fromARGB(221, 0, 0, 0),
                       ),
                     ),
@@ -166,6 +166,83 @@ class ProductPage extends StatelessWidget {
                         const SizedBox(width: 10),
                         _thumb('images/D.png'),
                       ],
+                    ),
+                  ),
+
+                  const SizedBox(height: 28),
+
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    child: Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.all(20),
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(10),
+                      ),
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const Text(
+                            'Specifications',
+                            style: TextStyle(
+                              fontFamily: 'Raleway',
+                              fontSize: 40,
+                              fontWeight: FontWeight.bold,
+                            ),
+                          ),
+
+                          const SizedBox(height: 15),
+
+                          const Text(
+                            'Material',
+                            style: TextStyle(
+                              fontFamily: 'Raleway',
+                              fontSize: 33,
+                            ),
+                          ),
+
+                          const SizedBox(height: 15),
+
+                          Row(
+                            children: [
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 22, vertical: 7),
+                                decoration: BoxDecoration(
+                                  color: const Color.fromARGB(255, 255, 236, 236),
+                                  borderRadius: BorderRadius.circular(6),
+                                ),
+                                child: const Text(
+                                  'Cotton 95%',
+                                  style: TextStyle(
+                                    fontFamily: 'Nunito',
+                                    fontSize: 28,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+                              ),
+
+                              const SizedBox(width: 13),
+
+                              Container(
+                                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 7),
+                                decoration: BoxDecoration(
+                                  color: const Color.fromARGB(255, 255, 236, 236),
+                                  borderRadius: BorderRadius.circular(6),
+                                ),
+                                child: const Text(
+                                  'Nylon 5%',
+                                  style: TextStyle(
+                                    fontFamily: 'Nunito',
+                                    fontSize: 28,
+                                    fontWeight: FontWeight.w600,
+                                  ),
+                                ),
+                              ),
+                            ],
+                          ),
+                        ],
+                      ),
                     ),
                   ),
 
