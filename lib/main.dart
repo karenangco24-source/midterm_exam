@@ -317,59 +317,59 @@ class ProductPage extends StatelessWidget {
 
                     const SizedBox(height: 23),
 
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
-                  decoration: BoxDecoration(
-                    border: Border.all(
-                      color: const Color.fromARGB(255, 38, 56, 250),
-                      width: 2,
-                    ),
-                    borderRadius: BorderRadius.circular(20),
-                  ),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      const Text(
-                        'Standard',
-                        style: TextStyle(
-                          fontFamily: 'Nunito',
-                          fontSize: 33,
-                          fontWeight: FontWeight.w600
-                        ),
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 15),
+                    decoration: BoxDecoration(
+                      border: Border.all(
+                        color: const Color.fromARGB(255, 38, 56, 250),
+                        width: 2,
                       ),
-
-                      const SizedBox(width: 12),
-
-                      Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
-                        decoration: BoxDecoration(
-                          color: const Color.fromARGB(255, 240, 245, 255),
-                          borderRadius: BorderRadius.circular(6),
-                        ),
-                        child: const Text(
-                          '5–7 days',
+                      borderRadius: BorderRadius.circular(20),
+                    ),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.center,
+                      children: [
+                        const Text(
+                          'Standard',
                           style: TextStyle(
-                            fontFamily: 'Raleway',
-                            fontSize: 25,
-                            fontWeight: FontWeight.w500,
-                            color: Color.fromARGB(255, 33, 54, 243),
+                            fontFamily: 'Nunito',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w600
                           ),
                         ),
-                      ),
 
-                      const Spacer(),
+                        const SizedBox(width: 12),
 
-                      const Text(
-                        '\$3.00',
-                        style: TextStyle(
-                          fontFamily: 'Raleway',
-                          fontSize: 33,
-                          fontWeight: FontWeight.w600,
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 6),
+                          decoration: BoxDecoration(
+                            color: const Color.fromARGB(255, 240, 245, 255),
+                            borderRadius: BorderRadius.circular(6),
+                          ),
+                          child: const Text(
+                            '5–7 days',
+                            style: TextStyle(
+                              fontFamily: 'Raleway',
+                              fontSize: 25,
+                              fontWeight: FontWeight.w500,
+                              color: Color.fromARGB(255, 33, 54, 243),
+                            ),
+                          ),
                         ),
-                      ),
-                    ],
+
+                        const Spacer(),
+
+                        const Text(
+                          '\$3.00',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
-                ),
 
                  const SizedBox(height: 10),
 
@@ -429,16 +429,16 @@ class ProductPage extends StatelessWidget {
 
                  const SizedBox(height: 55),
 
-                    const Text(
-                      'Rating & Reviews',
-                      style: TextStyle(
-                        fontFamily: 'Raleway',
-                        fontSize: 40,
-                        fontWeight: FontWeight.w800,
-                      ),
+                  const Text(
+                    'Rating & Reviews',
+                    style: TextStyle(
+                      fontFamily: 'Raleway',
+                      fontSize: 40,
+                      fontWeight: FontWeight.w800,
                     ),
+                  ),
 
-                    const SizedBox(height: 20),
+                  const SizedBox(height: 20),
 
                   Row(
                     children: [
@@ -552,27 +552,27 @@ class ProductPage extends StatelessWidget {
                   ],
                 ),
   
-              const SizedBox(height: 50),
+                        const SizedBox(height: 50),
 
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.symmetric(vertical: 20),
-                decoration: BoxDecoration(
-                  color: const Color.fromARGB(255, 38, 73, 250),
-                  borderRadius: BorderRadius.circular(20),
-                ),
-                child: const Center(
-                  child: Text(
-                    'View All Reviews',
-                    style: TextStyle(
-                      fontFamily: 'Nunito',
-                      fontSize: 30,
-                      fontWeight: FontWeight.w400,
-                      color: Colors.white,
-                    ),
-                  ),
-                ),
-              ),
+                        Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.symmetric(vertical: 20),
+                          decoration: BoxDecoration(
+                            color: const Color.fromARGB(255, 38, 73, 250),
+                            borderRadius: BorderRadius.circular(20),
+                          ),
+                          child: const Center(
+                            child: Text(
+                              'View All Reviews',
+                              style: TextStyle(
+                                fontFamily: 'Nunito',
+                                fontSize: 30,
+                                fontWeight: FontWeight.w400,
+                                color: Colors.white,
+                              ),
+                            ),
+                          ),
+                        ),
                         ],
                       ),
                     ),
@@ -627,270 +627,346 @@ class ProductPage extends StatelessWidget {
                 ),
               ),
 
-      const SizedBox(height: 18),
+                const SizedBox(height: 18),
 
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 40),
-          child: Row(
-            children: [
-              Expanded(
-                child: _popularBox('images/E.png', 1.4, const Alignment(0, -1.2), 'New'),
-              ),
-              const SizedBox(width: 15),
-              Expanded(
-                child: _popularBox('images/F.png', 1.1, const Alignment(0, -1.0), 'Sale'),
-              ),
-              const SizedBox(width: 15),
-              Expanded(
-                child: _popularBox('images/G.png', 1.15, const Alignment(-0.2, -0.7), 'Hot'),
-              ),
-            ],
-          ),
-        ),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    child: Row(
+                      children: [
+                        Expanded(
+                          child: _popularBox('images/E.png', 1.4, const Alignment(0, -1.2), 'New'),
+                        ),
+                        const SizedBox(width: 15),
+                        Expanded(
+                          child: _popularBox('images/F.png', 1.1, const Alignment(0, -1.0), 'Sale'),
+                        ),
+                        const SizedBox(width: 15),
+                        Expanded(
+                          child: _popularBox('images/G.png', 1.15, const Alignment(-0.2, -0.7), 'Hot'),
+                        ),
+                      ],
+                    ),
+                  ),
 
-        const SizedBox(height: 35),
+                  const SizedBox(height: 35),
 
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 40),
-          child: const Text(
-            'You Might Like',
-            style: TextStyle(
-              fontFamily: 'Raleway',
-              fontSize: 40,
-              fontWeight: FontWeight.w800,
-            ),
-          ),
-        ),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    child: const Text(
+                      'You Might Like',
+                      style: TextStyle(
+                        fontFamily: 'Raleway',
+                        fontSize: 40,
+                        fontWeight: FontWeight.w800,
+                      ),
+                    ),
+                  ),
 
-        const SizedBox(height: 48),
+                  const SizedBox(height: 48),
 
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45),
-          child: Row(
-            children: [
-              _simpleBox('images/I.png', 1.8, const Alignment(0, -0.6)),
-              const SizedBox(width: 15),
-              _simpleBox('images/H.png', 1.15, const Alignment(0, -1.0)),
-            ],
-          ),
-        ),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 45),
+                    child: Row(
+                      children: [
+                        _simpleBox('images/I.png', 1.8, const Alignment(0, -0.6)),
+                        const SizedBox(width: 15),
+                        _simpleBox('images/H.png', 1.15, const Alignment(0, -1.0)),
+                      ],
+                    ),
+                  ),
 
-        const SizedBox(height: 15),
+                  const SizedBox(height: 15),
 
-Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 45),
-  child: Row(
-    children: const [
-      Expanded(
-        child: Text(
-          'Lorem ipsum dolor sit \namet consectetur',
-          style: TextStyle(
-            fontFamily: 'Nunito',
-            fontSize: 23,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-      SizedBox(width: 30),
-      Expanded(
-        child: Text(
-          'Lorem ipsum dolor sit \namet consectetur',
-          style: TextStyle(
-            fontFamily: 'Nunito',
-            fontSize: 23,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-    ],
-  ),
-),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 45),
+                  child: Row(
+                    children: const [
+                      Expanded(
+                        child: Text(
+                          'Lorem ipsum dolor sit \namet consectetur',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontSize: 23,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                      SizedBox(width: 30),
+                      Expanded(
+                        child: Text(
+                          'Lorem ipsum dolor sit \namet consectetur',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontSize: 23,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
 
-const SizedBox(height: 6),
+                const SizedBox(height: 6),
 
-Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 45),
-  child: Row(
-    children: const [
-      Expanded(
-        child: Text(
-          '\$17.00',
-          style: TextStyle(
-            fontFamily: 'Raleway',
-            fontSize: 33,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ),
-      SizedBox(width: 15),
-      Expanded(
-        child: Text(
-          '\$17.00',
-          style: TextStyle(
-            fontFamily: 'Raleway',
-            fontSize: 33,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ),
-    ],
-  ),
-),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 45),
+                  child: Row(
+                    children: const [
+                      Expanded(
+                        child: Text(
+                          '\$17.00',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                      SizedBox(width: 15),
+                      Expanded(
+                        child: Text(
+                          '\$17.00',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
 
-       const SizedBox(height: 22),
+                      const SizedBox(height: 22),
 
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45),
-          child: Row(
-            children: [
-              _simpleBox('images/B.png', 1.5, const Alignment(0, -0.2)),
-              const SizedBox(width: 15),
-              _simpleBox('images/J.png', 1.5, const Alignment(0, -1.0)),
-            ],
-          ),
-        ),
+                        Padding(
+                          padding: const EdgeInsets.symmetric(horizontal: 45),
+                          child: Row(
+                            children: [
+                              _simpleBox('images/B.png', 1.5, const Alignment(0, -0.2)),
+                              const SizedBox(width: 15),
+                              _simpleBox('images/J.png', 1.5, const Alignment(0, -1.0)),
+                            ],
+                          ),
+                        ),
 
-        const SizedBox(height: 15),
+                        const SizedBox(height: 15),
 
-Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 45),
-  child: Row(
-    children: const [
-      Expanded(
-        child: Text(
-          'Lorem ipsum dolor sit \namet consectetur',
-          style: TextStyle(
-            fontFamily: 'Nunito',
-            fontSize: 23,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-      SizedBox(width: 30),
-      Expanded(
-        child: Text(
-          'Lorem ipsum dolor sit \namet consectetur',
-          style: TextStyle(
-            fontFamily: 'Nunito',
-            fontSize: 23,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-    ],
-  ),
-),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 45),
+                  child: Row(
+                    children: const [
+                      Expanded(
+                        child: Text(
+                          'Lorem ipsum dolor sit \namet consectetur',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontSize: 23,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                      SizedBox(width: 30),
+                      Expanded(
+                        child: Text(
+                          'Lorem ipsum dolor sit \namet consectetur',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontSize: 23,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
 
-const SizedBox(height: 6),
+                const SizedBox(height: 6),
 
-Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 45),
-  child: Row(
-    children: const [
-      Expanded(
-        child: Text(
-          '\$17.00',
-          style: TextStyle(
-            fontFamily: 'Raleway',
-            fontSize: 33,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ),
-      SizedBox(width: 15),
-      Expanded(
-        child: Text(
-          '\$17.00',
-          style: TextStyle(
-            fontFamily: 'Raleway',
-            fontSize: 33,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ),
-    ],
-  ),
-),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 45),
+                  child: Row(
+                    children: const [
+                      Expanded(
+                        child: Text(
+                          '\$17.00',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                      SizedBox(width: 15),
+                      Expanded(
+                        child: Text(
+                          '\$17.00',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w700,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
 
-      const SizedBox(height: 22),
+              const SizedBox(height: 22),
 
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45),
-          child: Row(
-            children: [
-              _simpleBox('images/K.png', 1.4, const Alignment(0, -0.9)),
-              const SizedBox(width: 15),
-              _simpleBox('images/L.png', 1.3, const Alignment(0, -0.5)),
-            ],
-          ),
-        ),
+                Padding(
+                  padding: const EdgeInsets.symmetric(horizontal: 45),
+                  child: Row(
+                    children: [
+                      _simpleBox('images/K.png', 1.4, const Alignment(0, -0.9)),
+                      const SizedBox(width: 15),
+                      _simpleBox('images/L.png', 1.3, const Alignment(0, -0.5)),
+                    ],
+                  ),
+                ),
 
-        const SizedBox(height: 15),
+                const SizedBox(height: 15),
 
-Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 45),
-  child: Row(
-    children: const [
-      Expanded(
-        child: Text(
-          'Lorem ipsum dolor sit \namet consectetur',
-          style: TextStyle(
-            fontFamily: 'Nunito',
-            fontSize: 23,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-      SizedBox(width: 30),
-      Expanded(
-        child: Text(
-          'Lorem ipsum dolor sit \namet consectetur',
-          style: TextStyle(
-            fontFamily: 'Nunito',
-            fontSize: 23,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      ),
-    ],
-  ),
-),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 45),
+                    child: Row(
+                      children: const [
+                        Expanded(
+                          child: Text(
+                            'Lorem ipsum dolor sit \namet consectetur',
+                            style: TextStyle(
+                              fontFamily: 'Nunito',
+                              fontSize: 23,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ),
+                        SizedBox(width: 30),
+                        Expanded(
+                          child: Text(
+                            'Lorem ipsum dolor sit \namet consectetur',
+                            style: TextStyle(
+                              fontFamily: 'Nunito',
+                              fontSize: 23,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
 
-const SizedBox(height: 6),
+                  const SizedBox(height: 6),
 
-Padding(
-  padding: const EdgeInsets.symmetric(horizontal: 45),
-  child: Row(
-    children: const [
-      Expanded(
-        child: Text(
-          '\$17.00',
-          style: TextStyle(
-            fontFamily: 'Raleway',
-            fontSize: 33,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ),
-      SizedBox(width: 15),
-      Expanded(
-        child: Text(
-          '\$17.00',
-          style: TextStyle(
-            fontFamily: 'Raleway',
-            fontSize: 33,
-            fontWeight: FontWeight.w700,
-          ),
-        ),
-      ),
-    ],
-  ),
-),
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 45),
+                    child: Row(
+                      children: const [
+                        Expanded(
+                          child: Text(
+                            '\$17.00',
+                            style: TextStyle(
+                              fontFamily: 'Raleway',
+                              fontSize: 33,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        ),
+                        SizedBox(width: 15),
+                        Expanded(
+                          child: Text(
+                            '\$17.00',
+                            style: TextStyle(
+                              fontFamily: 'Raleway',
+                              fontSize: 33,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
 
+                  const SizedBox(height: 18),
 
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 1),
+                    child: Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.symmetric(vertical: 18, horizontal: 15),
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        boxShadow: [
+                          BoxShadow(
+                            color: Colors.black.withOpacity(0.08),
+                            blurRadius: 10,
+                            offset: const Offset(0, 4),
+                          ),
+                        ],
+                      ),
+                      child: Row(
+                        children: [
+                          Container(
+                          width: 90,
+                          height: 80,
+                          margin: const EdgeInsets.symmetric(horizontal: 20),
+                          decoration: BoxDecoration(
+                            color: const Color(0xFFF2F2F2),
+                            borderRadius: BorderRadius.circular(20),
+                          ),
+                          child: const Center(
+                            child: Icon(
+                              Icons.favorite_border,
+                              size: 55,
+                            ),
+                          ),
+                        ),
 
+                          Container(
+                              height: 80,
+                              width: 240,
+                              margin: const EdgeInsets.symmetric(horizontal: 20),
+                              decoration: BoxDecoration(
+                                color: const Color.fromARGB(255, 37, 37, 41),
+                                borderRadius: BorderRadius.circular(14),
+                              ),
+                              child: const Center(
+                                child: Text(
+                                  'Add To Cart',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontFamily: 'Nunito',
+                                    fontSize: 27,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          
+                          Container(
+                              height: 80,
+                              width: 240,
+                              margin: const EdgeInsets.symmetric(horizontal: 20),
+                              decoration: BoxDecoration(
+                                color: const Color.fromARGB(255, 38, 56, 250),
+                                borderRadius: BorderRadius.circular(14),
+                              ),
+                              child: const Center(
+                                child: Text(
+                                  'Buy Now',
+                                  style: TextStyle(
+                                    color: Colors.white,
+                                    fontFamily: 'Nunito',
+                                    fontSize: 30,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          
+                        ],
+                      ),
+                    ),
+                  ),
 
-                  const SizedBox(height: 4400),
                 ],
               ),
             ),
