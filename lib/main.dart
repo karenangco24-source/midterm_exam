@@ -51,6 +51,7 @@ class ProductPage extends StatelessWidget {
                           style: TextStyle(
                             fontFamily: 'Raleway',
                             fontSize: 55,
+                            fontWeight: FontWeight.w800,
                           ),
                         ),
                         GestureDetector(
@@ -95,7 +96,7 @@ class ProductPage extends StatelessWidget {
                           style: TextStyle(
                             fontFamily: 'Raleway',
                             fontSize: 40,
-                            fontWeight: FontWeight.bold,
+                            fontWeight: FontWeight.w800,
                           ),
                         ),
 
@@ -188,7 +189,7 @@ class ProductPage extends StatelessWidget {
                             style: TextStyle(
                               fontFamily: 'Raleway',
                               fontSize: 40,
-                              fontWeight: FontWeight.bold,
+                              fontWeight: FontWeight.w800,
                             ),
                           ),
 
@@ -199,6 +200,7 @@ class ProductPage extends StatelessWidget {
                             style: TextStyle(
                               fontFamily: 'Raleway',
                               fontSize: 33,
+                              fontWeight: FontWeight.w600
                             ),
                           ),
 
@@ -242,20 +244,21 @@ class ProductPage extends StatelessWidget {
                             ],
                           ),
 
-                          const SizedBox(height: 22),
+                          const SizedBox(height: 26),
 
                       const Text(
                         'Origin',
                         style: TextStyle(
                           fontFamily: 'Raleway',
                           fontSize: 33,
+                          fontWeight: FontWeight.w600,
                         ),
                       ),
 
-                      const SizedBox(height: 15),
+                      const SizedBox(height: 13),
 
                       Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 7),
+                        padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 6),
                         decoration: BoxDecoration(
                           color: const Color.fromARGB(255, 236, 241, 255),
                           borderRadius: BorderRadius.circular(6),
@@ -269,6 +272,37 @@ class ProductPage extends StatelessWidget {
                           ),
                         ),
                       ),
+
+                  const SizedBox(height: 24),
+
+                  Row(
+                    children: [
+                      const Text(
+                        'Size Guide',
+                        style: TextStyle(
+                          fontFamily: 'Raleway',
+                          fontSize: 33,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+
+                      const Spacer(),
+
+                      Container(
+                        width: 55,
+                        height: 55,
+                        decoration: const BoxDecoration(
+                          color: Color.fromARGB(255, 38, 56, 250),
+                          shape: BoxShape.circle,
+                        ),
+                        child: const Icon(
+                          Icons.arrow_forward,
+                          color: Colors.white,
+                          size: 37,
+                        ),
+                      ),
+                    ],
+                  ),
 
                         ],
                       ),
