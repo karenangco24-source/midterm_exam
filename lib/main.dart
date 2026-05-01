@@ -173,7 +173,7 @@ class ProductPage extends StatelessWidget {
                   const SizedBox(height: 25),
 
                   Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 40),
+                    padding: const EdgeInsets.symmetric(horizontal: 25),
                     child: Container(
                       width: double.infinity,
                       padding: const EdgeInsets.all(20),
@@ -442,11 +442,11 @@ class ProductPage extends StatelessWidget {
 
                   Row(
                     children: [
-                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
-                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
-                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
-                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 60),
-                      const Icon(Icons.star_border, color: Color.fromARGB(255, 232, 174, 0), size: 60),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 55),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 55),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 55),
+                      const Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 55),
+                      const Icon(Icons.star_border, color: Color.fromARGB(255, 232, 174, 0), size: 55),
 
                       const SizedBox(width: 25),
 
@@ -460,7 +460,7 @@ class ProductPage extends StatelessWidget {
                           '4/5',
                           style: TextStyle(
                             fontFamily: 'Raleway',
-                            fontSize: 30,
+                            fontSize: 27,
                             fontWeight: FontWeight.w600,
                             color: Color.fromARGB(255, 0, 0, 0),
                           ),
@@ -468,6 +468,91 @@ class ProductPage extends StatelessWidget {
                       ),
                     ],
                   ),
+
+                 const SizedBox(height: 25),
+
+                Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Container(
+                    width: 95,
+                    height: 95,
+                    padding: const EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: Colors.white,
+                      shape: BoxShape.circle,
+                      boxShadow: [
+                        BoxShadow(
+                          color: Colors.black.withOpacity(0.15),
+                          blurRadius: 10,
+                          spreadRadius: 4,
+                          offset: const Offset(0, 4), 
+                        ),
+                      ],
+                    ),
+                    child: ClipOval(
+                      child: ClipOval(
+                        child: SizedBox(
+                          width: 80,
+                          height: 80,
+                          child: Transform.scale(
+                            scale: 1.25, 
+                            child: Image.asset(
+                              'images/F.png',
+                              fit: BoxFit.cover,
+                              alignment: const Alignment(0.3, -1.0),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+
+                    const SizedBox(width: 35),
+
+                    Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        const Text(
+                          'Veronika',
+                          style: TextStyle(
+                            fontFamily: 'Raleway',
+                            fontSize: 33,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+
+                        const SizedBox(height: 8),
+
+                        Row(
+                          children: const [
+                            Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 40),
+                            Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 40),
+                            Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 40),
+                            Icon(Icons.star, color: Color.fromARGB(255, 232, 174, 0), size: 40),
+                            Icon(Icons.star_border, color: Color.fromARGB(255, 232, 174, 0), size: 40),
+                          ],
+                        ),
+
+                        const SizedBox(height: 20),
+
+                        const Text(
+                          'Lorem ipsum dolor sit amet, consetetur sadipscing' 
+                          '\nelitr, sed diam nonumy eirmod tempor invidunt ut' 
+                          '\nlabore et dolore magna aliquyam erat, sed ...',
+                          style: TextStyle(
+                            fontFamily: 'Nunito',
+                            fontSize: 23,
+                            fontWeight: FontWeight.w600,
+                            color: Colors.black,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
+  
+                
                         ],
                       ),
                     ),
